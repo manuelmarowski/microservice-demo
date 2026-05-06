@@ -1,0 +1,45 @@
+GET http://localhost:3002/health
+
+###
+
+GET http://localhost:3002/api/loans
+
+
+###
+
+# @prompt loanId
+GET http://localhost:3002/api/loans/{{loanId}}
+
+
+###
+
+# @prompt loanId
+POST http://localhost:3002/api/loans/{{loanId}}/redeem
+Content-Type: application/json
+
+{ 
+}
+
+
+###
+# @prompt customerId 
+POST http://localhost:3002/api/loans
+Content-Type: application/json
+
+{ 
+    "customerId": "{{customerId}}",
+    "itemDescription": "test",
+    "estimatedValue": 100
+}
+
+
+###
+
+GET http://localhost:3002/api/loans/requests
+
+
+###
+
+
+# @prompt correlationId
+GET http://localhost:3002/api/loans/requests/{{correlationId}}

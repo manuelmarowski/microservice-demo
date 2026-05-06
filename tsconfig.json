@@ -1,0 +1,15 @@
+{
+    "files": [],
+    "references": [
+        {
+            "path": "packages/contracts"
+        },
+        {
+            "path": "packages/customer-service"
+        },
+        {
+            "path": "packages/pawn-loan-service"
+        }
+    ],
+    "extends": "./tsconfig.base.json"
+}

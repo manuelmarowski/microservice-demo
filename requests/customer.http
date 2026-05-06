@@ -1,0 +1,47 @@
+POST http://localhost:3001/api/customers
+content-type: application/json
+
+{
+    "firstName": "Max",
+    "lastName": "Mustermann",
+    "email": "max.mustermann@mail.com",
+    "creditScore": 100
+}
+
+### 
+
+GET http://localhost:3001/api/customers
+
+###
+
+# @prompt customerId
+
+GET http://localhost:3001/api/customers/{{customerId}}
+
+###
+
+# @prompt customerId
+PATCH http://localhost:3001/api/customers/{{customerId}}
+content-type: application/json
+
+{
+    "email": "max.mustermann@mail.com",
+    "creditScore": 10
+}
+
+###
+
+# @prompt customerId
+
+DELETE http://localhost:3001/api/customers/{{customerId}}
+
+###
+
+# @prompt customerId
+
+POST http://localhost:3001/api/customers/{{customerId}}/check
+Content-Type: application/json
+
+{
+    "correlationId": "test"
+}
